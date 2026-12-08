@@ -1,5 +1,7 @@
 # Babcock Campus Companion
 
+[Live Web Demo](https://rectrostar.github.io/Babcock-Campus-Companion/)
+
 A cross-platform React Native directory for Babcock University accommodation. It helps students browse male and female halls, filter by accommodation tier, search room details, and open a dedicated information page for each hostel.
 
 ## Features
